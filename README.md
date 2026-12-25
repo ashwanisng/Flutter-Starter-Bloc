@@ -52,25 +52,36 @@ flutter run -d chrome    # Web
 
 ```text
 lib/
-├── blocs/               # Feature-wise Bloc logic
-│   └── home/
-│       ├── home_bloc.dart
-│       ├── home_event.dart
-│       └── home_state.dart
-├── config/              # Global themes and environment setup
-├── constants/           # Static values (colors, strings)
-├── models/              # Data models
-├── repositories/        # Interfaces and data providers
-├── routes/              # App-wide navigation routes
-├── screens/             # Feature-specific UIs
-│   └── home/
-│       ├── home_screen.dart
-│       ├── mobile_view.dart
-│       ├── tablet_view.dart
-│       └── desktop_view.dart
-├── services/            # APIs and shared services
-├── utils/               # Helper utilities
-│   └── responsive_layout.dart
-├── widgets/             # Shared components (buttons, cards, etc.)
-└── main.dart            # App entry point
+├── data/
+│   ├── repository/
+│   │   └── common_repository.dart   # Shared repository layer
+│   └── response/
+│       └── response.dart            # API response wrapper
+├── model/
+│   └── services/
+│       └── network_service.dart     # Network calls (Dio)
+├── utils/
+│   ├── helper/
+│   │   ├── debounce.dart
+│   │   └── exception_handler.dart
+│   ├── theme/
+│   │   ├── app_colors.dart
+│   │   ├── app_theme.dart
+│   │   └── styles.dart
+│   ├── values/
+│   │   ├── constants.dart
+│   │   ├── env.dart
+│   │   ├── strings.dart
+│   │   └── url.dart
+│   └── widgets/
+│       ├── custom_app_bar.dart
+│       └── error_widget.dart
+├── view/
+│   └── module/
+│       ├── home/
+│       │   └── home_view.dart
+│       └── splash/
+│           └── splash_view.dart
+├── app.dart                         # MaterialApp and Bloc providers
+└── main.dart                        # App entry point
 ```
