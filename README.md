@@ -33,20 +33,24 @@ This project provides a scalable base for new Flutter applications that require 
 ### Installation
 
 ```bash
-git clone https://github.com/your-username/flutter-starter-template.git
-cd flutter-starter-template
+git clone https://github.com/ashwanisng/Flutter-Starter-Bloc.git
+cd Flutter-Starter-Bloc
 flutter pub get
+```
 
+### Running the app
 
-## Running the app
-
+```bash
 flutter run -d android   # Android
 flutter run -d ios       # iOS
 flutter run -d chrome    # Web
+```
 
+---
 
-## Installation
+## Project Structure
 
+```text
 lib/
 ├── blocs/               # Feature-wise Bloc logic
 │   └── home/
@@ -69,3 +73,4 @@ lib/
 │   └── responsive_layout.dart
 ├── widgets/             # Shared components (buttons, cards, etc.)
 └── main.dart            # App entry point
+```
